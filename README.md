@@ -45,3 +45,13 @@
 - [Хабр | Почему ваши логи бесполезны и как это починить за полчаса](https://habr.com/ru/companies/otus/articles/1034388/) - кратко о structured logging
 - [Хабр | Человеческим языком про метрики (4 части)](https://habr.com/ru/companies/tochka/articles/683608/)
 - [Примеры кода](https://github.com/stasshiray/spp2026-examples/tree/lecture-2-deployment)
+
+
+### OAuth / JWT 
+
+- [Презентация с JWT](https://docs.google.com/presentation/d/10cYN1HydRoOBng0ApOYR6sKyey--pGo-A0EoMASv8os/edit?usp=sharing)
+- [Презентация с OAuth](https://docs.google.com/presentation/d/1WCSVNTfj9nDQwd7jJOlcGTnRl0WlSwiAtUkNPf8SFG0/edit?usp=sharing)
+
+### Агенты
+
+- [Код к лекции](https://github.com/stasshiray/bsuir-agent)
