@@ -1,9 +1,5 @@
 # Материалы по курсу СПП 2026
 
-## Лекция 26.12
-
-[Ссылка](https://meet.google.com/jrx-tkrh-eor)
-
 ## Правила игры
 
 - Посещения обязательны (почти), могут быть выборочные проверки.
@@ -69,4 +65,8 @@
 - Популярные паки скиллов для разработчиков: [от Addy Osmani](https://github.com/addyosmani/agent-skills), [от Matt Pocock](https://github.com/mattpocock/skills), [poteto mode](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md)
 - Несколько популярных Spec-Driven Development фреймворков: [Github Spec-Kit](https://speckit.org/), [Open-Spec](https://openspec.dev/), [superpowers](https://github.com/obra/superpowers)
 - [Что такое quality gates для ИИ-агентов](https://www.urvanov.com/ru/blog/quality-gates-ai-agents/)
+- [Что такое evals и как проверить LLM-агента перед релизом](https://igor-ya.ru/posts/llm-agent-evals-production-framework/)
+- [Как проверить пользу скилла с помощью evals — на примере падения CI](https://avito.tech/content/c7gykb3gm1-kak-proverit-polzu-skilla-s-pomoschyu-ev)
+- [Top 10 агентских уязвимостей](https://genai.owasp.org/top-10-for-agentic-applications-2026/)
+- [Top 10 уязвимостей навыков](https://owasp.github.io/www-project-agentic-skills-top-10/top10)
 
