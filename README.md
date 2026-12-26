@@ -26,7 +26,7 @@
 
 ## Материалы по теме лекций
 
-Материалы будут пополняться по мере чтения лекций. Если вы встретите ссылку на книгу, ~~ее можно гнусно спиратить~~ с ней можно ознакомиться строго в личных целях, скачав на [Anna's Archive](https://annas-archive.gl/).
+Материалы будут пополняться по мере чтения лекций. Если вы встретите ссылку на книгу, ~~ее можно гнусно спиратить~~ с ней можно ознакомиться строго в личных целях, скачав на [Z-library](https://z-library.sk/).
 
 ### Лекция 1 (06.09.2026)
 
@@ -58,4 +58,15 @@
 
 ### Агенты
 
-- [Код к лекции](https://github.com/stasshiray/bsuir-agent)
+- [Код к лекции](https://github.com/stasshiray/bsuir-agent) - пример агента-помошника на TS
+- [Рашка С. Строим LLM с нуля](https://www.piter.com/product/stroim-llm-s-nulya) - простая книга про мехнизм внимания и устройство LLM
+- [Хьюэн Ч. AI-инжинерия](https://www.piter.com/product/ai-inzheneriya-postroenie-prilozheniy-s-ispolzovaniem-bazovyh-modeley) - базовая книга по использованию LLM в приложениях
+- [Jungjun H, Younghee S. Build an AI Agent (From Scratch)](https://www.manning.com/books/build-an-ai-agent-from-scratch) - хорошее введение в написание агентов с примерами на Python
+
+### Разработка с агентами
+
+- [Код к лекции](https://github.com/stasshiray/bsuir-agentic-todolist) - пример приложения, написанного агентом, с Spec-Driven Development и quality gates
+- Популярные паки скиллов для разработчиков: [от Addy Osmani](https://github.com/addyosmani/agent-skills), [от Matt Pocock](https://github.com/mattpocock/skills), [poteto mode](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-mode/SKILL.md)
+- Несколько популярных Spec-Driven Development фреймворков: [Github Spec-Kit](https://speckit.org/), [Open-Spec](https://openspec.dev/), [superpowers](https://github.com/obra/superpowers)
+- [Что такое quality gates для ИИ-агентов](https://www.urvanov.com/ru/blog/quality-gates-ai-agents/)
+
